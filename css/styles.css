@@ -1,0 +1,905 @@
+/* =========================
+   BASE STYLES
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color-1: #535da1;
+  --primary-color-2: #14b789;
+  --white-color: #ffffff;
+  --hello-color: #212529;
+  --table-border-color: #eaeaea;
+  --background-color: #f9f9f9;
+  --contact-text-color: #717275;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background: var(--white-color);
+  color: #333;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  background: var(--primary-color-1);
+  padding: 15px 0;
+  color: var(--white-color);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+
+header ul {
+  list-style: none;
+  text-transform: uppercase;
+  height: 60px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+header li {
+  margin-left: 20px;
+  padding-left: 15px;
+}
+
+header a {
+  color: var(--white-color);
+  text-decoration: none;
+  font-size: 12px;
+  font-family: "DM Sans", sans-serif;
+  padding: 15px 0 13px;
+}
+
+header a.active,
+header a:hover {
+  color: var(--primary-color-2);
+  border-bottom: 2px solid var(--primary-color-2);
+}
+
+/* Utility Classes */
+.justify_between {
+  justify-content: space-between;
+}
+
+.align_center {
+  align-items: center;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+/* =========================
+   CONTACT (PHONE)
+========================= */
+.phone-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--white-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.phone-icon i {
+  color: #000;
+  font-size: 16px;
+}
+
+.phone-number {
+  width: 180px;
+  height: 50px;
+  border: 2px solid var(--white-color);
+  border-radius: 50px;
+  padding: 5px 15px;
+  color: var(--white-color);
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.phone-number:hover {
+  background: var(--white-color);
+  color: var(--primary-color-2);
+  border-color: var(--white-color);
+  cursor: pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  height: calc(100vh - 92px);
+  background: var(--primary-color-2);
+  width: 100%;
+  overflow-x: hidden;
+  margin-top: 92px;
+}
+
+.hero .container {
+  height: 100%;
+  padding-top: 100px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Wave Shape */
+.wave {
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+}
+
+.wave svg {
+  width: 100%;
+  height: auto;
+  margin-top: -1px;
+}
+
+/* Hero Text */
+.hero-text {
+  color: var(--white-color);
+  position: relative;
+  top: 60px;
+}
+
+.profile {
+  margin-bottom: 15px;
+}
+
+.profile-img {
+  width: 90.4px;
+  height: 90.4px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+.hello {
+  background: var(--white-color);
+  color: var(--hello-color);
+  padding: 5px 15px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 44px;
+}
+
+.available {
+  display: inline-block;
+  background: var(--white-color);
+  color: var(--primary-color-2);
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin: 20px 0;
+  font-size: 38px;
+  white-space: nowrap;
+}
+
+.begin-btn {
+  background: var(--primary-color-1);
+  color: var(--white-color);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.begin-btn:hover {
+  background: var(--primary-color-2);
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+.hero-img {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+
+.hero-img-circle {
+  position: absolute;
+  left: 160px;
+  width: 350px;
+  height: 350px;
+  padding: 50px;
+  background: var(--white-color);
+  border-radius: 50%;
+  display: inline-block;
+  text-align: right;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hero-img-circle img {
+  width: 100%;
+  min-width: 556px;
+  position: relative;
+  top: 0;
+  transform: translateX(-100px);
+  z-index: 1;
+}
+
+/* ===== About Section ===== */
+.about-section {
+  padding: 80px 0;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.about-card {
+  background: var(--primary-color-2);
+  color: var(--white-color);
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  font-size: 48px;
+}
+
+.about-card img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-heading {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  color: #6c757d;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 100;
+}
+
+
+/* =========================
+   INFO SECTION
+========================= */
+.info-section {
+  background: var(--background-color);
+  padding: 120px 0;
+}
+
+.info {
+  padding: 0 20px;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  height: 100%;
+}
+
+.info-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.info-table {
+  width: 100%;
+  height: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--table-border-color);
+  border-radius: 20px;
+  /* overflow: hidden; */
+}
+
+.info-table tr {
+  border-bottom: 1px solid var(--table-border-color);
+}
+
+.info-table td {
+  padding: 12px 16px;
+  font-size: 18px;
+  border-right: 1px solid var(--table-border-color);
+}
+
+.info-table .table-header td {
+  background-color: #f7f7f7;
+  font-weight: bold;
+  font-size: 32px;
+  text-align: left;
+}
+
+.info-table tr:nth-child(even) {
+  background-color: #f7f7f7;
+  /* striped effect */
+}
+
+.info-table td.label {
+  color: var(--primary-color-2);
+  font-weight: bold;
+  width: 35%;
+}
+
+.info-table tr:not(:first-child):not(:last-child) {
+  border-bottom: none;
+}
+
+
+/* Stats */
+.stats {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.stat-box {
+  padding: 8px 12px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+
+.stat-box:first-child {
+  border-top: none;
+  border-left: none;
+}
+
+
+.stat-box:last-child {
+  border-bottom: none;
+  border-right: none;
+}
+
+.stat-box:nth-child(2) {
+  border-top: none;
+  border-right: none;
+}
+
+.stat-box:nth-child(3) {
+  border-bottom: none;
+  border-left: none;
+}
+
+.stat-box h2 {
+  font-size: 62px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.stat-box p {
+  color: var(--primary-color-2);
+  font-weight: 500;
+  font-size: 18px;
+  margin: 0 0 16px;
+}
+
+
+.companies-section {
+  padding: 120px 0;
+  text-align: center;
+  font-size: 36px;
+  color: var(--hello-color);
+}
+
+.companies-section h3 {
+  margin: 0 0 48px;
+}
+
+.company-logo {
+  max-width: 100%;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  margin: 0 18px 0 18px;
+}
+
+.company-logo:hover {
+  transform: scale(1.2);
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+.services-section {
+  background: var(--background-color);
+  padding: 120px 0;
+}
+
+.services-title-card {
+  background: var(--primary-color-2);
+  color: var(--white-color);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  margin-bottom: 48px;
+  width: 100%;
+  font-size: 48px;
+}
+
+.services-title-card img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.services-card {
+  background: var(--white-color);
+  border: 2px solid transparent;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  padding: 40px 40px 240px 40px;
+  margin-bottom: 24px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-size: 36px;
+}
+
+.services-section .row>.col-lg-6:nth-child(1),
+.services-section .row>.col-lg-6:nth-child(3) {
+  margin-top: 40px;
+}
+
+.service-card-header {
+  padding: 0;
+}
+
+.services-card h4 {
+  margin: 0;
+}
+
+.services-card p {
+  font-size: 18px;
+  font-weight: 400;
+  text-align: left;
+  line-height: 1.6;
+  color: #6c757d;
+  margin: 0 0 16px;
+}
+
+
+.service-cost {
+  position: absolute;
+  /* bottom: 20px; */
+  left: 50%;
+  /* transform: translateX(-50%); */
+  background: var(--primary-color-1);
+  color: var(--white-color);
+  padding: 6px 20px 6px 15px;
+  margin: 0 0 0 65px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  overflow: hidden;
+}
+
+.service-cost::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* transform: translateY(-50%); */
+  width: 20px;
+  height: 20px;
+  background-color: var(--primary-color-2);
+  border-bottom-left-radius: 100%;
+
+}
+
+.services-card:hover {
+  /* transform: translateY(-10px); */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color-2);
+}
+
+.services-card:hover .service-cost {
+  background: var(--primary-color-2);
+  color: var(--white-color);
+}
+
+.services-card:hover .service-cost::after {
+  background-color: var(--primary-color-1);
+}
+
+.discover-btn {
+  display: inline-block;
+  margin-top: 16px;
+  margin-left: 0;
+  padding: 12px 24px;
+  border: 2px solid #ddd;
+  border-radius: 50px;
+  background-color: white;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+  font-size: 18px;
+  white-space: nowrap;
+}
+
+.discover-btn:hover {
+  background-color: var(--primary-color-2);
+  /* Your theme color */
+  color: var(--white-color);
+  border-color: var(--primary-color-2);
+  text-decoration: none;
+}
+
+.service-icon-card {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 225px;
+  width: 50%;
+  height: 49%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 0;
+  transform: rotate(-35deg);
+  transition: all 0.3s ease-in-out;
+}
+
+.service-icon {
+  font-size: 90px;
+  color: #333;
+  transform: rotate(357deg);
+  transition: color 0.3s ease-in-out;
+}
+
+.services-card:hover .service-icon-card {
+  background-color: var(--primary-color-2);
+}
+
+.services-card:hover .service-icon {
+  color: var(--white-color);
+}
+
+
+
+/* Projects Section */
+.projects-section {
+  padding: 120px 0;
+  text-align: center;
+  background: var(--white-color);
+}
+
+.projects-title {
+  color: #14b789;
+  /* green color from template */
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+.project-card {
+  background: var(--background-color);
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  /* 👈 ADD THIS */
+  transition: border-color 0.3s ease;
+  /* 👈 smooth transition */
+  margin-bottom: 24px;
+  padding: 40px;
+  white-space: nowrap;
+}
+
+.project-card:hover {
+  /* transform: translateY(-5px); */
+  border-color: var(--primary-color-2);
+}
+
+.project-card img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  transform: rotate(10deg) translateY(80px);
+  transition: all ease 0.5s;
+}
+
+.project-card:hover img {
+  transform: rotate(0deg) translateY(0);
+}
+
+.project-info {
+  background: var(--background-color);
+  /* padding: 15px; */
+  text-align: left;
+}
+
+.project-info h3 {
+  margin-bottom: 20px;
+  margin-top: 0;
+  font-weight: 600;
+  font-size: 36px;
+
+}
+
+.project-info small {
+  margin: 5px 0 0;
+  color: var(--primary-color-2);
+  text-transform: uppercase;
+}
+
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+.contact-section {
+  background-color: var(--background-color);
+  padding: 120px 0;
+}
+
+.contact-info {
+  background: var(--white-color);
+  border-radius: 10px;
+  padding: 30px 30px 60px 30px;
+  color: var(--contact-text-color);
+}
+
+.contact-info h6 {
+  font-size: 12px;
+  margin: 24px 0 16px;
+  color: var(--hello-color);
+}
+
+/* Style only the first h6 inside .contact-info */
+.contact-info h6:first-of-type {
+  margin: 0 0 16px;
+}
+
+.badge-pill {
+  background: var(--white-color);
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--background-color);
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin: 0 10px 10px 0;
+  text-align: center;
+  vertical-align: top;
+  display: inline-block;
+  width: fit-content;
+}
+
+.badge-pill:hover {
+  background: var(--primary-color-2);
+  color: #fff;
+}
+
+.social-icons a {
+  background: var(--white-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 100px;
+  border: 1px solid var(--table-border-color);
+  margin: 2px 2px 5px;
+  transition: background 0.3s ease, color 0.3s ease;
+  color: var(--hello-color);
+  text-decoration: none;
+  /* removes underline */
+}
+
+.social-icons a:hover {
+  background: var(--primary-color-2);
+  color: var(--white-color);
+}
+
+.contact-info p {
+  font-size: 18px;
+  margin: 0;
+  color: var(--contact-text-color);
+  font-weight: 400;
+}
+
+.contact-left {
+
+  border-right: 1px solid #ddd;
+  padding-right: 20px;
+
+}
+
+.contact-right {
+  padding-left: 20px;
+}
+
+
+
+/* .social-icons a {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: var(--primary-color);
+} */
+
+.contact-form input,
+.contact-form textarea,
+.contact-form .service-btn {
+  border-radius: 0;
+  border: 2px solid #ddd;
+  padding: 13px 12px;
+  margin: 0 0 24px;
+  width: 100%;
+}
+
+.service-btn {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 40px 50px;
+  border-radius: 0;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.3s ease;
+  color: var(--contact-text-color);
+}
+
+.service-btn i {
+  font-size: 16px;
+  color: var(--primary-color-2);
+}
+
+.service-btn:hover,
+.contact-form input:hover,
+.contact-form textarea:hover {
+  background: var(--background-color);
+  /* color: #fff; */
+  border-color: var(--primary-color-2);
+}
+
+.contact-form textarea {
+  height: 150px;
+  width: 100%;
+}
+
+/* .submit-wrapper {
+text-align: right;
+} */
+.contact-form {
+
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 992px) {
+  .contact-form-container {
+    margin-top: 48px;
+    /* adjust as needed */
+  }
+}
+
+.contact-form button[type="submit"] {
+  margin-bottom: 0;
+  background: var(--primary-color-2);
+  border-radius: 100px;
+  color: var(--white-color);
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 13px 12px;
+  text-align: right;
+  display: block;
+  /* so margin works even if not flex */
+  margin-left: auto;
+  /* pushes to the far right */
+  align-self: flex-end;
+  /* if parent is flex, this pins it right */
+}
+
+.contact-form button[type="submit"]:hover {
+  background: var(--primary-color-1);
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .contact-form button[type="submit"] {
+    width: 100%;
+    /* full width on small screens */
+    text-align: center
+  }
+}
+
+.footer {
+  background: var(--white-color);
+  border-top: 1px solid #ddd;
+  padding: 50px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.footer-container {
+  display: flex;
+  /* enable flexbox */
+  justify-content: center;
+  align-items: center;
+  /* vertically center text */
+  flex-wrap: wrap;
+  /* wrap on small screens */
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer p+p {
+  border-left: 1px solid #ccc;
+  /* vertical line */
+  padding-left: 15px;
+  margin-left: 15px;
+}
+
+.footer .footer-link {
+  text-decoration: none;
+  color: var(--dark-color);
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.footer .footer-link:hover {
+  color: var(--primary-color-2);
+  text-decoration: underline;
+}
+
+/* Optional: remove vertical line when stacked on mobile */
+@media (max-width: 576px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer p+p {
+    border-left: none;
+    padding-left: 0;
+    margin-left: 0;
+    margin-top: 8px;
+  }
+}
